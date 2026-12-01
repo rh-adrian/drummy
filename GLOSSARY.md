@@ -8,6 +8,14 @@ An AI drummer you talk to. The chat AI writes grooves; drummy plays them through
 A short drum pattern (one to four bars) that drummy loops until it is changed or stopped.
 _Avoid_: Beat, drum track
 
+**Feel**:
+How a groove spaces the notes between the beats: straight (even), or swung or shuffled (the in-between note lands late). One feel covers a whole groove.
+_Avoid_: Vibe, style
+
+**Tuplet**:
+A group of notes squeezed evenly into the space where a different number would normally go, such as a triplet (three in the space of two) or five in one beat. A tuplet is written into a bar; it is not a feel.
+_Avoid_: Triplet feel, odd grouping
+
 **Tab**:
 Someone's written drum transcription of a specific song, posted on a tab site.
 _Avoid_: Tabs (as a singular), drum chart
